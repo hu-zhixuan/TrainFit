@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "ttlMin": 30,
   "bet": {
     "enabled": true,
@@ -58,24 +58,32 @@
     "trialDays": 3,
     "plans": {
       "free": {
-        "think": 3,
-        "convos": 5,
-        "photo": 3
+        "logs": 20,
+        "tokens": 120000,
+        "think": 2,
+        "convos": 3,
+        "photo": 2
       },
       "pro": {
         "price": 4.9,
+        "logs": 0,
+        "tokens": 500000,
         "think": 20,
         "convos": 10,
         "photo": 0
       },
       "max": {
         "price": 9.9,
+        "logs": 0,
+        "tokens": 0,
         "think": 0,
         "convos": 0,
         "photo": 0
       }
     },
     "gates": {
+      "log": true,
+      "tokens": true,
       "photo": true,
       "overload": true,
       "plan": true,
